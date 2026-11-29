@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   ch96:
-    uses: Chameleon96-devel/Template_MiSTer_ch96/.github/workflows/ch96-core.yml@master
+    uses: Chameleon96-devel/Template_MiSTer_ch96/.github/workflows/ch96-core.yml@ch96
     with:
       revision: PCAT-286_ch96      # .qsf to build (without extension)
       core: PCAT-286               # -> releases/ZX-Spectrum_AAAAMMDD_ch96.rbf
